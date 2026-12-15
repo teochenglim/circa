@@ -61,6 +61,7 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: fs
+          version: v0.77.0
           scan-ref: .
           format: table
           scanners: vuln
@@ -72,6 +73,7 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: fs
+          version: v0.77.0
           scan-ref: .
           format: sarif
           output: trivy.sarif
@@ -106,6 +108,7 @@ jobs:
         uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
         with:
           scan-type: image
+          version: v0.77.0
           image-ref: circa:scan
           format: table
           scanners: vuln
