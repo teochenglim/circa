@@ -7,6 +7,7 @@ Newest first.
 | Version | Theme | Status |
 | :--- | :--- | :--- |
 | [v1.1.0](RELEASE/v1.1.0.md) | Windows (and other non-Linux/non-macOS) system collection | Not started |
+| [v1.0.8](RELEASE/v1.0.8.md) | Security patch: `golang.org/x/net` CVE-2026-97044, Go 1.27.5 stdlib CVEs | **Shipped** |
 | [v1.0.7](RELEASE/v1.0.7.md) | Security patch: `github.com/klauspost/compress` CVE-2026-116591, CI Trivy v0.77.0 | **Shipped** |
 | [v1.0.6](RELEASE/v1.0.6.md) | Security patch: `golang.org/x/net` CVE-2026-78661 | **Shipped** |
 | [v1.0.5](RELEASE/v1.0.5.md) | Security patch: `go-jose/v4` CVE-2026-116587, all direct deps + Go 1.27.3 bumped | **Shipped** |
